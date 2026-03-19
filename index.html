@@ -234,7 +234,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 20px;
+      gap: 26px;
       margin-top: 14px;
     }
 
@@ -242,7 +242,7 @@
       background: none;
       border: none;
       cursor: pointer;
-      padding: 4px;
+      padding: 5px;
       opacity: 0.4;
       transition: opacity 0.2s ease;
       line-height: 0;
@@ -253,17 +253,17 @@
     }
 
     .compare-nav-btn img {
-      width: 30px;
+      width: 39px;
       height: auto;
       display: block;
     }
 
     .compare-nav-indicator {
-      font-size: 12px;
+      font-size: 16px;
       font-weight: 500;
       letter-spacing: 0.08em;
       color: var(--ink-muted);
-      min-width: 28px;
+      min-width: 36px;
       text-align: center;
     }
 
@@ -437,10 +437,10 @@
       <h1>PPT 연구소</h1>
       <p class="subtitle">견적 경로를 선택해 주세요.</p>
       <div class="path-buttons">
-        <button type="button" class="path-btn" data-path="font" data-price="6000" data-base="100000">
+        <button type="button" class="path-btn" data-path="font" data-price="8000" data-base="150000">
           폰트 위주 리뉴얼
         </button>
-        <button type="button" class="path-btn" data-path="full" data-price="15000" data-base="250000">
+        <button type="button" class="path-btn" data-path="full" data-price="20000" data-base="250000">
           전체 디자인 리뉴얼
         </button>
       </div>
@@ -501,10 +501,10 @@
         </div>
         <div class="checkbox-item">
           <label for="optGuide">회사 내 스타일 가이드 있음</label>
-          <input type="checkbox" id="optGuide" value="-100000">
+          <input type="checkbox" id="optGuide" value="-50000">
         </div>
         <div class="checkbox-item">
-          <label for="optAsset">이미지 에셋 필요</label>
+          <label for="optAsset">이미지 에셋 개발 필요 (별도문의, +100,000원~)</label>
           <input type="checkbox" id="optAsset" data-inquiry>
         </div>
       </div>
@@ -566,7 +566,7 @@
       var optCheckboxes = [
         { id: 'optNoFile', value: 150000 },
         { id: 'optRef',    value: -50000  },
-        { id: 'optGuide',  value: -100000 },
+        { id: 'optGuide',  value: -50000  },
         { id: 'optAsset',  inquiry: true  }
       ];
 
@@ -783,7 +783,7 @@
           quoteAmountEl.textContent = formatMoney(result.total);
         }
         if (hasInquiryOption()) {
-          quoteDetailEl.textContent  = '이미지에셋 - 별도 문의';
+          quoteDetailEl.textContent  = '이미지에셋 개발 - 별도문의 (+100,000원~)';
           quoteDetailEl.style.display = 'block';
         } else {
           quoteDetailEl.textContent  = '';
